@@ -1,5 +1,3 @@
-# Setup CloudBoxIO on Your System
-
 ## Setup for Windows
 
 ### 🔹 Using Releases (Windows)
