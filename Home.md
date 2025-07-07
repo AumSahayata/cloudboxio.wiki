@@ -6,7 +6,7 @@ CloudBoxIO is a lightweight, self-hosted file storage and sharing service built 
 
 ## 🚀 Features
 
-- 🔐 User authentication (Signup/Login) using JWT
+- 🔐 User authentication and authorization using JWT
 - 📁 Upload, list, and download personal files
 - 🌐 Shared file support (public listing)
 - 🗑️ File deletion
@@ -14,6 +14,12 @@ CloudBoxIO is a lightweight, self-hosted file storage and sharing service built 
 - 📊 SQLite-based metadata and user storage
 - 📂 Optional file logging and server logs
 - 🧠 Auto-generated `.env` file with required flags and JWT secret
+- 🎛️ Admin-only user management
+- 🗂️ Upload multiple files
+- 🛑 Graceful shutdown
+- 📱 Minimal Web UI
+- 🚧 Rate Limiting
+- 🧪 Unit testing
 
 ---
 
@@ -28,7 +34,16 @@ CloudBoxIO is a lightweight, self-hosted file storage and sharing service built 
 
 ---
 
-## 🧪 Getting Started
+## 📚 Documentation
+
+- 🛠️ [Setup Guide](https://github.com/AumSahayata/cloudboxio/wiki/Setup-Guide)
+- ⚙️ [Configuration (.env)](https://github.com/AumSahayata/cloudboxio/wiki/Configurations)
+- 🔐 [User APIs](https://github.com/AumSahayata/cloudboxio/wiki/User-APIs)
+- 📁 [File APIs](https://github.com/AumSahayata/cloudboxio/wiki/File-APIs)
+
+
+---
+## 🔧 Installation & Setup
 
 ### Prerequisites
 
@@ -37,7 +52,7 @@ CloudBoxIO is a lightweight, self-hosted file storage and sharing service built 
 - [Setup guide](https://github.com/AumSahayata/cloudboxio/wiki/Setup-Guide)
 ---
 
-## 🧾 Logging
+## 🧾 Logging Overview
 
 Logs are saved to logs/server.log by default.
 
@@ -53,14 +68,17 @@ This project is open-source and available under the [MIT License](https://github
 
 ---
 
-## 🧰 Suggestions or Help?
+## 🤝 Contributing
 
-Feel free to open an issue or PR. You can also consider enhancements like:
-- 🔄 Docker support
-- 💻 Frontend
-- 🛠️ CI pipelines or GitHub Actions
-- ⏳ Unit & integration tests
-- 📴 Graceful shutdown
+Have an idea or want to contribute?
+
+- 💬 Join the [Discussions](https://github.com/AumSahayata/cloudboxio/discussions) for questions or ideas
+- 🐞 Report bugs via [Issues](https://github.com/AumSahayata/cloudboxio/issues)
+- 🤖 Suggestions for enhancement:
+  - 🔄 Docker support
+  - 🖥️ Frontend UI
+  - 🧪 More tests (unit/integration)
+  - 🛠️ GitHub Actions / CI
 
 ---
 
