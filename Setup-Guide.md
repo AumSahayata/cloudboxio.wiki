@@ -63,7 +63,12 @@ This guide will help you set up **CloudBoxIO** on your system using either a pre
     go mod tidy
     ```
 
-5. You're now ready to begin development!
+5. Run the server:
+   ```bash
+   go run main.go
+   ```
+
+6. You're now ready to begin development!
 
 ---
 
