@@ -122,9 +122,10 @@ Common status codes:
 - `201 Created` – Resource created
 - `204 No Content` - User was successfully deleted
 - `400 Bad Request` – Invalid input
-- `401 Unauthorized` – Invalid or missing token
+- `401 Unauthorized` – Invalid credentials
 - `403 Forbidden` – Admin-only access
 - `404 Not Found` – Resource doesn't exist
+- `498 Invalid Token` – Expired or malformed JWT
 - `500 Internal Server Error` – Unexpected error
 
 ---
