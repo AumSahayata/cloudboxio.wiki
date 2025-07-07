@@ -1,4 +1,4 @@
-## ⚙️ Setup Guide
+## 🏗️ Setup Guide
 
 This guide will help you set up **CloudBoxIO** on your system using either a prebuilt release or building from source. The instructions work for Windows, macOS, and Linux.
 
