@@ -18,6 +18,7 @@ CloudBoxIO is a lightweight, self-hosted file storage and sharing service built 
 - 🗂️ Upload multiple files
 - 🛑 Graceful shutdown
 - 📱 Minimal Web UI
+- 🔍 Search through uploaded or shared files by filename using query parameters
 - 🚧 Rate Limiting
 - 🧪 Unit testing
 
