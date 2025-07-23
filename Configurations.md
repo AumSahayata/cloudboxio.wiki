@@ -16,8 +16,9 @@ LOG_FILE_OPS=true
 USE_DEFAULT_UI=true
 FILES_DIR=uploads/
 SHARED_DIR=shared/
+ENABLE_RATE_LIMIT=true
 MAX_UPLOAD_SIZE_MB=100
-RATE_LIMIT_MAX=20
+RATE_LIMIT_MAX=30
 RATE_LIMIT_EXPIRATION_SECOND=30
 JWT_SECRET=<JWT Secret>
 ```
@@ -34,8 +35,9 @@ JWT_SECRET=<JWT Secret>
 | `USE_DEFAULT_UI`                | Serve the built-in frontend interface                                    | `true`              |
 | `FILES_DIR`                     | Path to store user-uploaded files                                        | `uploads/`          |
 | `SHARED_DIR`                    | Subdirectory inside `FILES_DIR` used for shared/public files             | `shared/`           |
+| `ENABLE_RATE_LIMIT`             | Enable rate limiting                                                     | `true`              |
 | `MAX_UPLOAD_SIZE_MB`            | Maximum allowed upload file size in MB                                   | `100`               |
-| `RATE_LIMIT_MAX`                | Max number of requests per rate limit window                             | `20`                |
+| `RATE_LIMIT_MAX`                | Max number of requests per rate limit window                             | `30`                |
 | `RATE_LIMIT_EXPIRATION_SECOND`  | Rate limit window duration in seconds                                    | `30`                |
 | `JWT_SECRET`                    | Secret used to sign JWTs (**keep this secret and secure!**)              | **Required**        |
 
