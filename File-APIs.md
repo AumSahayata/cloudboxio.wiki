@@ -37,11 +37,11 @@ file=<your_file>
 
 ---
 
-### `GET /files[:shared]`
+### `GET /files[:keyword][:shared]`
 List uploaded files.
 
 **Query Parameters**
-- :shared (optional): Use `/files?shared=true` to list publicly shared files.
+- :shared (optional): Use `/files?keyword=""?shared=true` to list publicly shared files.
 
 **Headers**
 - `Authorization: Bearer <JWT>`
