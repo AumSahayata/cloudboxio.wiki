@@ -99,11 +99,11 @@ List all registered users.
 
 ---
 
-### `DELETE /users/{username}` _(Admin Only)_
+### `DELETE /users/{user_id}` _(Admin Only)_
 Delete a specific user by username.
 
 **Example:**  
-`DELETE /users/john`
+`DELETE /users/123`
 
 ---
 
