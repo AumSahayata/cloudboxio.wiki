@@ -59,6 +59,7 @@ Retrieve current user's profile.
 **Response**
 ```json
 {
+  "id": "string",
   "username": "string",
   "is_admin": true
 }
@@ -87,10 +88,12 @@ List all registered users.
 ```json
 [
   {
+    "id": "string",
     "username": "string",
     "is_admin": true
   },
   {
+    "id": "string",
     "username": "string",
     "is_admin": false
   }
