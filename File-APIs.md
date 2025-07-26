@@ -38,7 +38,7 @@ file=<your_file>
 ---
 
 ### `GET /files[:keyword][:shared]`
-List uploaded files.
+List/Search uploaded files.
 
 **Query Parameters**
 - :shared (optional): Use `/files?keyword=""?shared=true` to list publicly shared files.
