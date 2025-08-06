@@ -103,7 +103,7 @@ List all registered users.
 ---
 
 ### `DELETE /users/{user_id}` _(Admin Only)_
-Delete a specific user by username.
+Delete a specific user by user id.
 
 **Example:**  
 `DELETE /users/123`
