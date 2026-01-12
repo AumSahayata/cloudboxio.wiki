@@ -23,7 +23,7 @@ This guide will help you set up **CloudBoxIO** on your system using either a pre
 
 1. Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/cloudboxio.git
+    git clone https://github.com/AumSahayata/cloudboxio.git
     ```
 
 2. Navigate into the project directory:
@@ -50,7 +50,7 @@ This guide will help you set up **CloudBoxIO** on your system using either a pre
 1. Install [Go](https://golang.org/doc/install) (**version 1.24 or higher**).
 2. Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/cloudboxio.git
+    git clone https://github.com/AumSahayata/cloudboxio.git
     ```
 
 3. Navigate into the project directory:
