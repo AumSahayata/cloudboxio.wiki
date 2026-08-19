@@ -22,50 +22,91 @@ chmod +x cloudboxio
 
 ### 🔹 Option 2: Using Docker
 
-Docker provides an isolated environment and avoids the need to install Go or configure the application dependencies manually.
+Docker allows you to run CloudBoxIO without installing Go or configuring the application dependencies manually.
 
 #### Prerequisites
 
 Install [[Docker](https://docs.docker.com/get-docker/)](https://docs.docker.com/get-docker/) and make sure Docker is running.
 
-#### Using the Docker Image
+#### Using Docker Compose
 
-Pull the latest CloudBoxIO image:
-
-```bash
-docker pull <your-docker-image>
-```
-
-Run the container:
+Clone the repository:
 
 ```bash
-docker run -d \
-  --name cloudboxio \
-  -p 3000:3000 \
-  <your-docker-image>
+git clone https://github.com/AumSahayata/cloudboxio.git
 ```
 
-CloudBoxIO will then be available at:
+Navigate into the project directory:
+
+```bash
+cd cloudboxio
+```
+
+Build and start CloudBoxIO:
+
+```bash
+docker compose up -d --build
+```
+
+CloudBoxIO will be available at:
 
 ```text
 http://localhost:3000
 ```
 
-#### Using Docker Compose
+The Compose configuration creates a persistent Docker volume named `cloudboxio_data` that stores the application's:
 
-If the repository provides a `docker-compose.yml` / `compose.yml`, you can start CloudBoxIO with:
+* Database
+* Uploaded files
+* Logs
+* `.env` configuration
+
+This means the application data persists when the container is stopped or recreated.
+
+#### Check the Container
 
 ```bash
-docker compose up -d
+docker compose ps
 ```
 
-To stop it:
+View application logs:
+
+```bash
+docker compose logs -f
+```
+
+#### Stop CloudBoxIO
 
 ```bash
 docker compose down
 ```
 
-> ⚠️ Replace the Docker image name and any required volume/environment configuration above with the values used by the project's actual Docker configuration.
+Stopping the container does **not** remove the persistent `cloudboxio_data` volume.
+
+To stop the application and remove its persistent data:
+
+```bash
+docker compose down -v
+```
+
+> ⚠️ `docker compose down -v` permanently removes the Docker volume containing your CloudBoxIO data. Use this only if you intentionally want to delete the application's stored data.
+
+#### Configuration
+
+CloudBoxIO generates its `.env` configuration inside the persistent `/data` directory on first startup.
+
+The Docker Compose configuration also supports optional environment variable overrides, for example:
+
+```yaml
+environment:
+  PORT: "3000"
+  JWT_EXPIRY_HOURS: "24"
+  MAX_UPLOAD_SIZE_MB: "100"
+```
+
+Add these under the `cloudboxio` service in `docker-compose.yml` if you need to override the application's defaults.
+
+> 💡 The included `docker-compose.yml` is the recommended way to run CloudBoxIO with Docker because it automatically builds the image, exposes port `3000`, creates persistent storage, and restarts the container automatically after failures or host reboots.
 
 ---
 
