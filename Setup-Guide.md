@@ -6,7 +6,7 @@ This guide will help you set up **CloudBoxIO** on your system using a prebuilt r
 
 ### 🔹 Option 1: Using Prebuilt Releases
 
-1. Download the binary from the [[latest release](https://github.com/AumSahayata/cloudboxio/releases)](https://github.com/AumSahayata/cloudboxio/releases).
+1. Download the binary from the [latest release](https://github.com/AumSahayata/cloudboxio/releases).
 2. Move the binary into a new **empty folder** — it will auto-generate the required files on first run.
 3. Run the binary once to initialize configuration files.
 4. Modify the `.env` file as needed for your environment.
@@ -26,7 +26,7 @@ Docker allows you to run CloudBoxIO without installing Go or configuring the app
 
 #### Prerequisites
 
-Install [[Docker](https://docs.docker.com/get-docker/)](https://docs.docker.com/get-docker/) and make sure Docker is running.
+Install [Docker](https://docs.docker.com/get-docker/) and make sure Docker is running.
 
 #### Using Docker Compose
 
@@ -136,13 +136,13 @@ go mod download
 go build .
 ```
 
-5. Run the compiled binary and continue setup as described in [[Using Prebuilt Releases](https://github.com/AumSahayata/cloudboxio/wiki/Setup-Guide/_edit#-option-1-using-prebuilt-releases)](#-option-1-using-prebuilt-releases).
+5. Run the compiled binary and continue setup as described in [Using Prebuilt Releases](#-option-1-using-prebuilt-releases).
 
 ---
 
 ### 🔹 Option 4: Setting Up a Development Environment
 
-1. Install [[Go](https://golang.org/doc/install)](https://golang.org/doc/install) (**version 1.24 or higher**).
+1. Install [Go](https://golang.org/doc/install) (**version 1.25 or higher**).
 
 2. Clone the repository:
 
@@ -186,12 +186,12 @@ go run main.go
 
 If you get stuck or have questions:
 
-* Check out the [**[Discussions](https://github.com/AumSahayata/cloudboxio/discussions)**](https://github.com/AumSahayata/cloudboxio/discussions) tab first — your question might already be answered.
+* Check out the [**Discussions**](https://github.com/AumSahayata/cloudboxio/discussions) tab first — your question might already be answered.
 * If it’s not, feel free to **start a new discussion**.
 
 If you’ve found a bug:
 
-* Please open a [**[GitHub Issue](https://github.com/AumSahayata/cloudboxio/issues)**](https://github.com/AumSahayata/cloudboxio/issues) with steps to reproduce.
+* Please open a [**GitHub Issue**](https://github.com/AumSahayata/cloudboxio/issues) with steps to reproduce.
 
 > 💡 Use **Discussions** for help, ideas, or feature suggestions.
 > 🐞 Use **Issues** for bugs and technical problems.
