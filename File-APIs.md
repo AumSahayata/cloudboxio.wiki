@@ -427,12 +427,12 @@ All error responses follow this structure:
 
 If you're stuck or have questions:
 
-* Check the [**[Discussions](https://github.com/AumSahayata/cloudboxio/discussions)**](https://github.com/AumSahayata/cloudboxio/discussions).
+* Check the [**Discussions**](https://github.com/AumSahayata/cloudboxio/discussions).
 * If not already addressed, feel free to **start a new discussion**.
 
 If you found a bug:
 
-* Open a [**[GitHub Issue](https://github.com/AumSahayata/cloudboxio/issues)**](https://github.com/AumSahayata/cloudboxio/issues) with steps to reproduce.
+* Open a [**GitHub Issue**](https://github.com/AumSahayata/cloudboxio/issues) with steps to reproduce.
 
 > 💡 Use **Discussions** for help, ideas, or feature suggestions.
 > 🐞 Use **Issues** for bugs or technical problems.
